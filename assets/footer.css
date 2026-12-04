@@ -49,6 +49,15 @@
 .footer-nome {
   margin: 0;
   font-size: 1.2rem;
+  /* O rodapé tem fundo escuro nos dois modos, então o nome fica branco
+     aqui — e não herda a cor escura do h2 do corpo (foi isso que o
+     apagou no modo claro). */
+  color: var(--color-footer-heading);
+}
+
+.footer-nome .ntn,
+.footer-nome .construtora {
+  color: inherit;
 }
 
 .footer-marca p {
