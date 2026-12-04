@@ -103,8 +103,6 @@
   --color-bg-disabled: #2e2827;
   --color-border-disabled: #3a3331;
   --color-shadow: rgba(0, 0, 0, 0.45);
-  --color-on-secondary: #eef2f8;
-  --color-on-secondary-soft: rgba(238, 242, 248, 0.75);
   --color-footer-bg: #121010;
   --color-footer-text: rgba(255, 255, 255, 0.72);
 }

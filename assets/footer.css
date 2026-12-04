@@ -13,6 +13,7 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 32px;
+  align-items: start;
 }
 
 .footer-marca {
@@ -26,10 +27,19 @@
    cabeçalho. Antes ela era um background-image com caminho absoluto
    ("/img/logo.png"), que no GitHub Pages resolvia para a raiz do domínio
    (thiagomndes.github.io/img/logo.png -> 404) e por isso nunca aparecia. */
+/* Logo e nome lado a lado, para o nome alinhar com os títulos das
+   outras colunas ("Links rápidos", "Atendimento", "Redes sociais"). */
+.footer-marca-topo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
 .footer-logo {
-  height: 64px;
+  height: 48px;
   width: auto;
   display: block;
+  flex: 0 0 auto;
 }
 
 .footer-marca .logo-nome {
@@ -92,6 +102,10 @@
   .footer-marca {
     align-items: center;
     text-align: center;
+  }
+
+  .footer-marca-topo {
+    justify-content: center;
   }
 
   .footer-logo {
