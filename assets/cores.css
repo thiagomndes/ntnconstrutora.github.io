@@ -108,3 +108,23 @@
   --color-footer-bg: #121010;
   --color-footer-text: rgba(255, 255, 255, 0.72);
 }
+
+/* Regras diretas (além das variáveis acima), para o tema escuro aparecer
+   mesmo que uma folha em cache resolva as variáveis com os valores claros. */
+[data-theme="dark"] body {
+  background-color: #171414;
+}
+
+[data-theme="dark"] .header {
+  background-color: #221e1d;
+}
+
+[data-theme="dark"] .imovel.destaque,
+[data-theme="dark"] .motivo {
+  background-color: #262120;
+}
+
+[data-theme="dark"] .busca-imoveis select {
+  background-color: #262120;
+  color: #e6ddd9;
+}

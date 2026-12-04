@@ -219,6 +219,28 @@
     </div>
   </footer>
 
+  <script>
+    // Modo noturno (único lugar que liga o botão; não depende de script.js).
+    (function () {
+      var botao = document.querySelector('.botao-tema');
+      if (!botao) return;
+      var icone = botao.querySelector('span');
+      function atualizar() {
+        var escuro = document.documentElement.getAttribute('data-theme') === 'dark';
+        if (icone) icone.textContent = escuro ? '☀' : '☾';
+        botao.setAttribute('aria-pressed', String(escuro));
+        botao.setAttribute('aria-label', escuro ? 'Voltar ao modo claro' : 'Alternar modo noturno');
+      }
+      botao.addEventListener('click', function () {
+        var escuro = document.documentElement.getAttribute('data-theme') === 'dark';
+        var proximo = escuro ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', proximo);
+        try { localStorage.setItem('ntn-tema', proximo); } catch (e) {}
+        atualizar();
+      });
+      atualizar();
+    })();
+  </script>
 </body>
 
 </html>
