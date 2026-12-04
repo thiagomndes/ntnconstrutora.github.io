@@ -37,6 +37,10 @@
   /* altura do header, atualizada via JS (fallback 80px caso o JS não rode a tempo) */
   --header-height: 80px;
 
+  /* Fundos de página e cabeçalho (mesmos valores claros de antes) */
+  --color-page-bg: #f0f0f0;
+  --color-header-bg: #f8f8f8;
+
   /* Superfícies para as novas seções (destaques, motivos, footer) */
   --color-surface: #ffffff;
   --color-surface-muted: #f6f4f1;
@@ -80,4 +84,27 @@
 }
 .motivos .reveal:nth-child(4) {
   transition-delay: 0.3s;
+}
+
+/* ------------------------- MODO NOTURNO ---------------------------------------- */
+/* Só vale quando o usuário ativa o botão no cabeçalho (data-theme="dark").
+   No modo claro, nada muda: as cores, fontes e imagens continuam as mesmas. */
+[data-theme="dark"] {
+  --color-page-bg: #171414;
+  --color-header-bg: #221e1d;
+  --color-surface: #262120;
+  --color-surface-muted: #2e2827;
+  --color-text-dark: #f5efec;
+  --color-text-medium: #e6ddd9;
+  --color-text-light: #b0a49f;
+  --color-text-disabled: #7a6f6b;
+  --color-bg-hover: #332c2a;
+  --color-border-light: #4a423f;
+  --color-bg-disabled: #2e2827;
+  --color-border-disabled: #3a3331;
+  --color-shadow: rgba(0, 0, 0, 0.45);
+  --color-on-secondary: #eef2f8;
+  --color-on-secondary-soft: rgba(238, 242, 248, 0.75);
+  --color-footer-bg: #121010;
+  --color-footer-text: rgba(255, 255, 255, 0.72);
 }

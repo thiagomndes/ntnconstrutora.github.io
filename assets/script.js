@@ -1,5 +1,29 @@
 document.addEventListener('DOMContentLoaded', () => {
 
+  // Modo noturno: alterna data-theme no <html> e guarda a escolha.
+  // Respeita a escolha salva; sem escolha salva, segue o sistema.
+  const botaoTema = document.querySelector('.botao-tema');
+
+  function atualizarBotaoTema() {
+    if (!botaoTema) return;
+    const escuro = document.documentElement.dataset.theme === 'dark';
+    botaoTema.querySelector('span').textContent = escuro ? '☀' : '☾';
+    botaoTema.setAttribute('aria-pressed', String(escuro));
+    botaoTema.setAttribute('aria-label', escuro ? 'Voltar ao modo claro' : 'Alternar modo noturno');
+  }
+
+  if (botaoTema) {
+    botaoTema.addEventListener('click', () => {
+      const escuro = document.documentElement.dataset.theme === 'dark';
+      const proximo = escuro ? 'light' : 'dark';
+      document.documentElement.dataset.theme = proximo;
+      try { localStorage.setItem('ntn-tema', proximo); } catch (e) {}
+      atualizarBotaoTema();
+    });
+  }
+  atualizarBotaoTema();
+
+
   // Mapeamento de cidades por estado
   const cidadesPorEstado = {
     piaui: [

@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NTN Construtora | Contato</title>
+  <script>try{var t=localStorage.getItem('ntn-tema');if(t){document.documentElement.dataset.theme=t}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches){document.documentElement.dataset.theme='dark'}}catch(e){}</script>
   <link rel="icon" type="image/png" href="./img/logo.png">
   <link rel="stylesheet" href="./assets/styles.css">
   <script src="./assets/script.js" defer></script>
@@ -25,6 +26,8 @@
         <li><a href="sobre.html">Sobre</a></li>
         <li><a href="contato.html">Contato</a></li>
       </ul>
+
+      <button class="botao-tema" type="button" aria-label="Alternar modo noturno" aria-pressed="false"><span aria-hidden="true">☾</span></button>
 
       <div class="busca-imoveis">
         <select class="estado">
@@ -86,10 +89,8 @@
   <footer class="footer">
     <div class="footer-conteudo">
       <div class="footer-coluna footer-marca">
-        <span class="logo-nome">
-
-          <h2 class="footer-nome"><span class="ntn">NTN</span> <span class="construtora">Construtora</span></h2>
-        </span>
+        <img src="./img/logo.png" alt="Logo NTN Construtora" class="footer-logo">
+        <h2 class="footer-nome"><span class="ntn">NTN</span> <span class="construtora">Construtora</span></h2>
         <p>Construindo lares e transformando futuros em todo o Brasil, com mais de 550 mil chaves entregues.</p>
       </div>
 
